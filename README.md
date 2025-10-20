@@ -35,7 +35,16 @@ Simple android app that sets timers on specific dates and hours and notify them 
     - **Emulator:** If you don't have a physical device connected, you'll need to create an Android Virtual Device (AVD). Go to `Tools > Device Manager` and create a new virtual device.
     - **Physical Device:** Connect your Android device to your computer via USB. Ensure you have USB debugging enabled in the device's Developer options.
   - **Run the app:** Click the green "Run" button (looks like a play icon) in the toolbar. Android Studio will build the app and deploy it to your selected emulator or physical device.
- 
+
+## Screenshots:
+
+![Main page](screenshots/main-page.png)
+![Add reminder page](screenshots/add-reminder-page.png)
+![Update reminder page](screenshots/update-reminder-page.png)
+![Reminders list](screenshots/reminders-list-per-date-page.png)
+
+**Note:** To access 'Reminders list page' and 'Add reminder page' access the specific date from calendar from where the reminders were created
+
 ## Author
 
 Covrig Victor
